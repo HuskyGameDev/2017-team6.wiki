@@ -6,10 +6,10 @@
 0. Get GitBash if you do not have it on **Windows**
 1. Navigate/Create the folder that you want to hold your Unity Projects
 2. Fork the GitHub Repository so you have a personal copy
-3. Clone your forked repo: git clone **<span>https://github.com/(your username)/2017-team6.git**
+3. Clone your forked repo: git clone **ht<span>tps://github.com/(your username)/2017-team6.git**
 4. Once you have it cloned, Navigate into folder that was created (should be 2017-team6): 
-* git remote add (your username) **<span>https://github.com/(your username)/2017-team6.git**
-* git remote set-url origin **<span>https://github.com/HuskyGameDev/2017-team6.git**
+* git remote add (your username) **ht<span>tps://github.com/(your username)/2017-team6.git**
+* git remote set-url origin **ht<span>tps://github.com/HuskyGameDev/2017-team6.git**
 5. Open Unity
 6. Open the folder that you cloned
 - There you go you should have everything setup
