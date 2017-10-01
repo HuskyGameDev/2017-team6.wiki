@@ -2,7 +2,7 @@
 
 
 ## Steps to get the project on your machine
--1. Download Unity 5.5.1f
+-1. Download Unity 2017.5.1f
 0. Get GitBash if you do not have it on **Windows**
 1. Navigate/Create the folder that you want to hold your Unity Projects
 2. Fork the GitHub Repository so you have a personal copy
