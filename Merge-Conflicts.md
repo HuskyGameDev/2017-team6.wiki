@@ -1,9 +1,9 @@
-##Handling Merge conflicts
+## Handling Merge conflicts
 
-####Important!!!
+#### Important!!!
 Do not modify the main scene for the game unless the task specifically says to.
 If you do accidentally end up modifying a scene then check it out using - git checkout (Path to file)
-####Important!!!
+#### Important!!!
 
 1. So your pull-request has a merge conflict
 2. Navigate to the branch your merge conflict
@@ -14,12 +14,12 @@ If you do accidentally end up modifying a scene then check it out using - git ch
 6. Now you need to resolve the conflicts! Wooo!
 7. To check what needs to be changed, a helpful command is **git diff**
 
-####NOTE: Sometimes there is a conflict but that doesn't mean you need to remove anything. They might both have relevant data that you need.  Use proper judgement when removing things.
+#### NOTE: Sometimes there is a conflict but that doesn't mean you need to remove anything. They might both have relevant data that you need.  Use proper judgement when removing things.
 
 ```
 $ git diff
 
-**++<<<<<<< 5da6a18822cf2731d879ac63470317a59b96e930 (This is what your head is at)
+** ++<<<<<<< 5da6a18822cf2731d879ac63470317a59b96e930 (This is what your head is at)
 
  ++ A conflict
 
@@ -29,7 +29,7 @@ $ git diff
 
  ++ A conflict
 
-**++>>>>>>> And another one (Your current branch changes are above this ^^^^)
+** ++>>>>>>> And another one (Your current branch changes are above this ^^^^)
 ```
 
 8. Go into the file(s) and resolve conflicts. **YOU MAY NEED TO CONTACT WHOEVER ELSE TO RESOLVE THE CONFLICT**
