@@ -15,7 +15,7 @@
 - There you go you should have everything setup
 - Unity might have to create somethings
 
-##Development Workflow
+## Development Workflow
 
 1. Find task to do
 2. Create an issue for the task (Title, Short Description, Assign it to yourself)
@@ -25,7 +25,7 @@
 6. Do work...
 7. When done... 
 
-**OR if checkpoint, just don't merge**
+** OR if checkpoint, just don't merge**
 * Highly recommend creating a pull-request before you leave to do other things, so that you have something to refer back to incase you forget your branch name
 8. **git add -A**
 9. **git commit -m "(insert message here)"**
@@ -33,4 +33,4 @@
 11. Go into GitHub -> Pull-Request -> Create a Pull-Request **OR** Do it from the branch menu **OR** in the code section at the top
 
 
-###IMPORTANT: Try to make sure that 2 people are not working on the same thing at the same time
+### IMPORTANT: Try to make sure that 2 people are not working on the same thing at the same time
