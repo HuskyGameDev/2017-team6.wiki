@@ -9,7 +9,7 @@
 3. **git fetch origin** (Get the most recent changes from the repo)
 4. **git rebase origin/master**
 5. Now your console should look something like this: 
-**MTU+ronaldl@Fallout MINGW64 ~/Unity_Proj/team10_hgd (anotha_test|REBASE 1/1)** This means conflict
+**MTU+ronaldl@Fallout MINGW64 {path to dir}/2016-team6 ({branch name}|REBASE 1/1)** This means conflict
 6. Now you need to resolve the conflicts! Wooo!
 7. To check what needs to be changed, a helpful command is **git diff**
 
