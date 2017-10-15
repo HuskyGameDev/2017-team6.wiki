@@ -11,7 +11,7 @@
 * git remote add (your username) **ht<span>tps://github.com/(your username)/2017-team6.git**
 * git remote set-url origin **ht<span>tps://github.com/HuskyGameDev/2017-team6.git**
 5. Update your fork
-6. git checkout master && git fetch origin && git merge origin/master
+6. **git checkout master && git fetch origin && git merge origin/master**
 7. Open Unity
 8. Open the folder that you cloned
 - There you go you should have everything setup
