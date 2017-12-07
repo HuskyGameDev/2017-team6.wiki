@@ -16,3 +16,6 @@ git reset --hard (does not keep your changes)
 git checkout .
 ### Uncheck **some** files for committing *you have a file that you don't want to commit
 git checkout '_path to file(s)_'
+### When Rebasing. Just take your version
+git checkout --[ours (your version), theirs (master's version)] '_path to file(s)_'
+- **make sure to fix whatever you broke if you broke anything**
