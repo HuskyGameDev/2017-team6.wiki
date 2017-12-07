@@ -18,4 +18,5 @@ git checkout .
 git checkout '_path to file(s)_'
 ### When Rebasing. Just take your version
 git checkout --[ours (your version), theirs (master's version)] '_path to file(s)_'
+Example: git checkout --ours Assets/Scenes/dev.scene.unity.tmp
 - **make sure to fix whatever you broke if you broke anything**
